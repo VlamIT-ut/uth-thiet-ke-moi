@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trang chủ UTH, bản thiết kế mới</title>
+<meta name="claude:search" content="Bản thiết kế lại website một trường đại học giao thông vận tải, bấm thử được trên máy tính và điện thoại, nền trắng và màu xanh ngọc. Trang chủ có ô tìm ngành, lối đi theo người dùng, các bước tuyển sinh, ngành theo lĩnh vực, tin tức và đời sống sinh viên.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="index">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="i-arr" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+ <symbol id="i-down" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></symbol>
+ <symbol id="i-left" viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></symbol>
+ <symbol id="i-right" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></symbol>
+ <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></symbol>
+ <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+ <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+ <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2"/></symbol>
+ <symbol id="i-home" viewBox="0 0 24 24"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></symbol>
+ <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5a2 2 0 012-2h13v16H6a2 2 0 00-2 2zM4 5v16M8 7h7"/></symbol>
+ <symbol id="i-cap" viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5zM6 11v5c3 2.5 9 2.5 12 0v-5M22 9v6"/></symbol>
+ <symbol id="i-news" viewBox="0 0 24 24"><path d="M4 5h13v14H6a2 2 0 01-2-2zM17 9h3v8a2 2 0 01-2 2M8 9h5M8 13h5"/></symbol>
+ <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.5-7-12a7 7 0 0114 0c0 5.5-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></symbol>
+</svg>
+
+<div id="app">
+ <div class="util">
+  <div class="wrap">
+   <nav aria-label="Lối đi theo người dùng">
+    <a href="index.html#loi-di" data-path="0">Thí sinh và phụ huynh</a>
+    <a href="index.html#loi-di" data-path="1">Sinh viên</a>
+    <a href="index.html#loi-di" data-path="2">Doanh nghiệp</a>
+    <a href="index.html#loi-di" data-path="3">Cựu sinh viên</a>
+   </nav>
+   <nav aria-label="Liên kết nhanh" style="gap:18px;align-items:center">
+    <a href="https://portal.ut.edu.vn" target="_blank" rel="noopener">Cổng sinh viên</a>
+    <a href="https://courses.ut.edu.vn" target="_blank" rel="noopener">E-Learning</a>
+    <a href="tel:02835128986">Tuyển sinh 028 3512 8986</a>
+    <span class="lang"><a href="#" aria-current="true">VN</a><a href="#" data-soon>EN</a></span>
+   </nav>
+  </div>
+ </div>
+
+ <header class="hd">
+  <div class="wrap">
+   <a class="logo" href="index.html" aria-label="Trang chủ UTH"><img src="assets/img/logo.png" alt="Trường Đại học Giao thông vận tải TP.HCM" width="249" height="45"></a>
+   <nav class="mainnav" aria-label="Menu chính" id="mainnav"></nav>
+   <div class="hdr-act">
+    <button class="icb" type="button" data-open="search" aria-label="Tìm kiếm"><svg class="ic"><use href="#i-search"/></svg></button>
+    <a class="btn" href="tuyen-sinh.html#dang-ky">Đăng ký xét tuyển</a>
+    <button class="icb burger" type="button" data-open="menu" aria-label="Mở menu"><svg class="ic"><use href="#i-menu"/></svg></button>
+   </div>
+  </div>
+ </header>
+
+ <main>
+  <section class="hero hero2 hero3">
+   <div class="hgrid">
+    <div class="hcopy">
+     <p class="kick">Trường Đại học Giao thông vận tải TP.HCM</p>
+     <h1><span><i>Kiến thức</i> <i>–</i> <i>Kỹ năng</i></span> <em><i>Sáng tạo</i> <i>–</i> <i>Hội nhập</i></em></h1>
+     <p class="phil">Triết lý giáo dục của trường</p>
+     <p class="lead">Đào tạo nhân lực và nghiên cứu, chuyển giao công nghệ về giao thông vận tải và các lĩnh vực liên quan, từ năm 1988.</p>
+     <div class="finder">
+      <label for="q">Bạn muốn học ngành gì?</label>
+      <div class="fbox">
+       <svg class="ic"><use href="#i-search"/></svg>
+       <input id="q" type="search" autocomplete="off" placeholder="Ví dụ: logistics, ô tô, hàng hải" aria-controls="sug">
+       <button class="btn" type="button" id="qgo">Tìm ngành</button>
+      </div>
+      <div class="sug" id="sug" role="listbox"></div>
+      <div class="pop"><span>Nhiều người tìm:</span>
+       <button type="button" data-q="Logistics">Logistics</button>
+       <button type="button" data-q="Vi mạch">Vi mạch và AI</button>
+       <button type="button" data-q="Ô tô">Ô tô</button>
+       <button type="button" data-q="Hàng hải">Hàng hải</button>
+      </div>
+     </div>
+     <div class="cta">
+      <a class="btn light" href="#dang-tuyen">Các hệ đang tuyển sinh <svg class="ic"><use href="#i-arr"/></svg></a>
+      <a class="btn line" href="#nganh-hoc">Xem các ngành học</a>
+     </div>
+    </div>
+    <div class="wall"><div class="tilt" aria-hidden="true"><div class="col"><img src="assets/img/sinh-vien.jpg" alt=""><img src="assets/img/mo-phong.jpg" alt=""><img src="assets/img/thu-vien.jpg" alt=""><img src="assets/img/sinh-vien.jpg" alt=""><img src="assets/img/mo-phong.jpg" alt=""><img src="assets/img/thu-vien.jpg" alt=""></div><div class="col"><img src="assets/img/toa-nha.jpg" alt=""><img src="assets/img/the-thao.jpg" alt=""><img src="assets/img/ky-tuc-xa.jpg" alt=""><img src="assets/img/toa-nha.jpg" alt=""><img src="assets/img/the-thao.jpg" alt=""><img src="assets/img/ky-tuc-xa.jpg" alt=""></div><div class="col"><img src="assets/img/clb.jpg" alt=""><img src="assets/img/sinh-vien.jpg" alt=""><img src="assets/img/mo-phong.jpg" alt=""><img src="assets/img/clb.jpg" alt=""><img src="assets/img/sinh-vien.jpg" alt=""><img src="assets/img/mo-phong.jpg" alt=""></div></div><a class="live" href="#dang-tuyen"><span class="dot"></span><span><b>Đang nhận hồ sơ</b>Thạc sĩ, đại học từ xa, liên thông và văn bằng 2</span><svg class="ic"><use href="#i-arr"/></svg></a></div>
+   </div>
+   <div class="route">
+    <div class="wrap">
+     <h2>Chọn theo lĩnh vực</h2>
+     <ul class="stops" id="stops"></ul>
+    </div>
+   </div>
+  </section>
+
+  <section class="sec open-adm" id="dang-tuyen" aria-labelledby="h-open">
+   <div class="wrap">
+    <div class="sh"><h2 id="h-open">Đang tuyển sinh</h2><a class="more" href="tuyen-sinh.html">Trang tuyển sinh <svg class="ic"><use href="#i-arr"/></svg></a></div>
+    <div class="oa">
+     <a class="oc" href="#" data-soon><span class="st on">Đang nhận hồ sơ</span><h3>Thạc sĩ năm 2026, đợt 4</h3><p>Dành cho người đã tốt nghiệp đại học, học tại các giảng đường ở TP.HCM.</p><span class="go">Xem thông báo <svg class="ic"><use href="#i-arr"/></svg></span></a>
+     <a class="oc" href="#" data-soon><span class="st on">Đang nhận hồ sơ</span><h3>Đại học từ xa năm 2026</h3><p>Học trực tuyến 6 chương trình, cho người đã tốt nghiệp THPT, cao đẳng hoặc đại học.</p><span class="go">Xem thông báo <svg class="ic"><use href="#i-arr"/></svg></span></a>
+     <a class="oc" href="#" data-soon><span class="st on">Đang nhận hồ sơ</span><h3>Liên thông, văn bằng 2, vừa làm vừa học</h3><p>Đại học hình thức đào tạo thường xuyên năm 2026, cho người đang đi làm.</p><span class="go">Xem thông báo <svg class="ic"><use href="#i-arr"/></svg></span></a>
+     <a class="oc" href="#" data-soon><span class="st on">Đang nhận hồ sơ</span><h3>Thạc sĩ Quản lý Cảng và Logistics</h3><p>Liên kết với Đại học Tongmyong, Hàn Quốc. Người học nhận hai bằng.</p><span class="go">Xem thông báo <svg class="ic"><use href="#i-arr"/></svg></span></a>
+     <a class="oc soon" href="#tuyen-sinh"><span class="st">Chờ đề án 2026</span><h3>Đại học chính quy năm 2026</h3><p>Năm 2025, thí sinh đăng ký từ 16/7 đến 28/7 trên hệ thống của Bộ Giáo dục và Đào tạo.</p><span class="go">Những điều cần biết <svg class="ic"><use href="#i-arr"/></svg></span></a>
+    </div>
+   </div>
+  </section>
+
+  <section class="facts prove" aria-labelledby="h-pv">
+   <div class="pvbg" aria-hidden="true"></div>
+   <div class="wrap">
+    <div class="pvh">
+     <p class="kick">Thành tựu và chất lượng</p>
+     <h2 id="h-pv">Nhân lực cho ngành giao thông vận tải, từ năm 1988</h2>
+    </div>
+    <div class="pvn">
+     <div class="fact"><b>36.000+</b><span>Sinh viên và học viên</span></div>
+     <div class="fact"><b>60+</b><span>Chương trình đào tạo từ đại học đến tiến sĩ</span></div>
+     <div class="fact"><b>5</b><span>Cơ sở và giảng đường ở TP.HCM, Vũng Tàu và Đồng Nai</span></div>
+    </div>
+    <ul class="badges">
+     <li><b>Kiểm định cơ sở giáo dục</b><span>Đạt chuẩn năm 2017 và năm 2022</span></li>
+     <li><b>AUN-QA</b><span>Thành viên mạng lưới bảo đảm chất lượng Đông Nam Á từ 2019</span></li>
+     <li><b>ISO 9001:2015</b><span>Hệ thống quản lý chất lượng</span></li>
+    </ul>
+   </div>
+  </section>
+
+  <section class="sec" id="thong-bao" aria-labelledby="h-tb">
+   <div class="wrap tbtt">
+    <div class="tb">
+     <div class="sh"><h2 id="h-tb">Thông báo</h2><a class="more" href="#" data-soon>Tất cả thông báo <svg class="ic"><use href="#i-arr"/></svg></a></div>
+     <ul class="tbl">
+      <li><a href="#" data-soon><span class="cat">Tốt nghiệp</span><b>Đăng ký tham gia Lễ vinh danh tân tiến sĩ, thạc sĩ, kỹ sư và cử nhân năm 2026</b></a></li>
+      <li><a href="#" data-soon><span class="cat">Khoa học</span><b>Mời viết bài cho Hội thảo Khoa học và Công nghệ Giao thông vận tải CTST 2027</b></a></li>
+      <li><a href="#" data-soon><span class="cat">Hành chính</span><b>Lựa chọn tổ chức hành nghề đấu giá tài sản</b></a></li>
+      <li><a href="#" data-soon><span class="cat">Nhà trường</span><b>Thư cảm ơn nhân kỷ niệm 44 năm Ngày Nhà giáo Việt Nam 20/11/2026</b></a></li>
+     </ul>
+    </div>
+    <div class="tt">
+     <div class="sh"><h2 id="h-tin">Tin tức và sự kiện</h2><a class="more" href="tin-tuc.html">Xem tất cả tin <svg class="ic"><use href="#i-arr"/></svg></a></div>
+     <a class="lead-n" href="bai-viet.html">
+      <img class="nimg" src="assets/img/ky-tuc-xa.jpg" alt="" loading="lazy">
+      <div>
+       <span class="cat">Hợp tác quốc tế</span>
+       <h3>UTH thiết lập quan hệ đối tác chiến lược với Trường Đại học Giao thông vận tải Liên bang Nga</h3>
+      </div>
+      <span class="more">Đọc bài viết <svg class="ic"><use href="#i-arr"/></svg></span>
+     </a>
+     <div class="nlist">
+      <a class="ni" href="bai-viet.html"><span class="cat">Nghiên cứu</span><h3>UTH khép lại hành trình Euréka 2026 với giải Ba</h3></a>
+      <a class="ni" href="bai-viet.html"><span class="cat">Doanh nghiệp</span><h3>UTH thúc đẩy hợp tác ba nhà để hỗ trợ doanh nghiệp chuyển đổi số</h3></a>
+      <a class="ni" href="bai-viet.html"><span class="cat">Hội thảo</span><h3>UTH đăng cai ICEOE 2026, kết nối nghiên cứu quốc tế</h3></a>
+     </div>
+    </div>
+   </div>
+   <div class="wrap"><p class="note">Tiêu đề lấy từ ut.edu.vn ngày 15/12/2026. Ngày đăng và đơn vị ban hành sẽ lấy từ hệ thống khi đưa vào chạy.</p></div>
+  </section>
+
+  <section class="sec adm" id="tuyen-sinh" aria-labelledby="h-ts">
+   <div class="wrap">
+    <div>
+     <h2 id="h-ts">Đại học chính quy: những điều cần biết</h2>
+     <p class="lead">Số liệu theo thông báo tuyển sinh năm 2025 của trường. Trường cập nhật khi công bố đề án năm 2026.</p>
+     <dl class="kf">
+      <div><dt>Mã trường</dt><dd>GTS</dd></div>
+      <div><dt>Phương thức</dt><dd>Xét tuyển thẳng theo quy chế của Bộ, ưu tiên xét tuyển theo quy định của trường, xét tuyển kết hợp</dd></div>
+      <div><dt>Học phí khóa 2025, mỗi tín chỉ</dt><dd>Chương trình chuẩn 450.000 đ, tiên tiến 980.000 đ, dạy bằng tiếng Anh 1.500.000 đ. Không tăng trong 3 năm đầu.</dd></div>
+      <div><dt>Đăng ký nguyện vọng</dt><dd>Trên hệ thống của Bộ Giáo dục và Đào tạo, thường vào tháng 7</dd></div>
+     </dl>
+     <div class="cta"><a class="btn light" href="tuyen-sinh.html#phuong-thuc">Điều kiện từng phương thức <svg class="ic"><use href="#i-arr"/></svg></a><a class="btn line" href="https://tuyensinh.ut.edu.vn" target="_blank" rel="noopener">Cổng tuyển sinh ↗</a></div>
+    </div>
+    <aside class="ask" aria-label="Tư vấn tuyển sinh">
+     <h3>Tư vấn tuyển sinh</h3>
+     <p>Hỏi về ngành, phương thức, học phí và hồ sơ.</p>
+     <a class="tel" href="tel:0832488288"><svg class="ic"><use href="#i-phone"/></svg>0832 488 288</a>
+     <div class="row"><span>Điện thoại bàn</span>028 3512 8986</div>
+     <div class="row"><span>Email</span>tuyensinh@ut.edu.vn</div>
+     <div class="row"><span>Zalo</span>tuyensinhuth</div>
+     <a class="btn" href="tuyen-sinh.html#hoi-dap">Gửi câu hỏi</a>
+    </aside>
+   </div>
+  </section>
+
+  <section class="sec" id="loi-di" aria-labelledby="h-loidi">
+   <div class="wrap">
+    <div class="sh"><h2 id="h-loidi">Bạn đang tìm gì ở UTH?</h2></div>
+    <div class="ptabs" role="tablist" id="ptabs"></div>
+    <div class="paths" id="paths"></div>
+   </div>
+  </section>
+
+  <section class="sec" id="nganh-hoc" aria-labelledby="h-nganh">
+   <div class="wrap">
+    <div class="sh"><h2 id="h-nganh">Ngành học theo lĩnh vực</h2><a class="more" href="nganh-hoc.html">Tất cả ngành <svg class="ic"><use href="#i-arr"/></svg></a></div>
+    <div class="tabs" role="tablist" id="tabs"></div>
+    <div class="progs" id="progs"></div>
+    <p class="note">Danh sách ngành lấy từ trang Tổng quan và trang Ngành đào tạo hiện tại.</p>
+   </div>
+  </section>
+
+  <section class="sec ck" id="cong-khai" aria-labelledby="h-ck">
+   <div class="wrap">
+    <div class="ckl">
+     <h2 id="h-ck">Công khai và bảo đảm chất lượng</h2>
+     <p class="lead">Thông tin trường công khai theo Thông tư 09/2024/TT-BGDĐT của Bộ Giáo dục và Đào tạo.</p>
+    </div>
+    <div class="docs">
+     <a href="#" data-soon><b>Báo cáo thường niên</b><span>Báo cáo hằng năm gửi Bộ và công bố cho xã hội</span><svg class="ic"><use href="#i-arr"/></svg></a>
+     <a href="#" data-soon><b>Điều kiện bảo đảm chất lượng</b><span>Giảng viên, cơ sở vật chất, thư viện</span><svg class="ic"><use href="#i-arr"/></svg></a>
+     <a href="#" data-soon><b>Chương trình đào tạo và chuẩn đầu ra</b><span>Từng ngành, từng trình độ</span><svg class="ic"><use href="#i-arr"/></svg></a>
+     <a href="#" data-soon><b>Sinh viên có việc làm sau tốt nghiệp</b><span>Kết quả khảo sát trong 12 tháng</span><svg class="ic"><use href="#i-arr"/></svg></a>
+     <a href="#" data-soon><b>Kết quả kiểm định</b><span>Báo cáo tự đánh giá và giấy chứng nhận</span><svg class="ic"><use href="#i-arr"/></svg></a>
+     <a href="#" data-soon><b>Quy chế và quy định</b><span>Đào tạo, tuyển sinh, công tác sinh viên</span><svg class="ic"><use href="#i-arr"/></svg></a>
+    </div>
+   </div>
+  </section>
+
+  <section class="sec life" aria-labelledby="h-life">
+   <div class="wrap">
+    <div class="sh"><h2 id="h-life">Đời sống sinh viên</h2>
+    </div>
+    <div class="strip" id="strip" aria-label="Ảnh đời sống sinh viên"></div>
+   </div>
+  </section>
+
+  <section class="sec" aria-labelledby="h-tl">
+   <div class="wrap">
+    <div class="sh"><h2 id="h-tl">Chặng đường được ghi nhận</h2><a class="more" href="gioi-thieu.html">Giới thiệu về trường <svg class="ic"><use href="#i-arr"/></svg></a></div>
+    <ol class="tl" id="tl"></ol>
+   </div>
+  </section>
+
+  <section class="sec" id="doi-tac" style="padding-top:0" aria-labelledby="h-pt">
+   <div class="wrap">
+    <div class="sh"><h2 id="h-pt">Đối tác và mạng lưới quốc tế</h2><a class="more" href="#" data-soon>Hợp tác quốc tế <svg class="ic"><use href="#i-arr"/></svg></a></div>
+    <div class="partners" id="partners"></div>
+   </div>
+  </section>
+
+
+ </main>
+
+  <details class="fab">
+   <summary><span class="dot" aria-hidden="true"></span>Hỏi tuyển sinh</summary>
+   <div class="fabp">
+    <p>Gọi, nhắn Zalo hoặc gửi email cho Phòng Tuyển sinh.</p>
+    <a href="tel:0832488288"><svg class="ic"><use href="#i-phone"/></svg><span><b>0832 488 288</b>Hotline tuyển sinh</span></a>
+    <a href="tel:02835128986"><svg class="ic"><use href="#i-phone"/></svg><span><b>028 3512 8986</b>Văn phòng tuyển sinh</span></a>
+    <a href="mailto:tuyensinh@ut.edu.vn"><svg class="ic"><use href="#i-news"/></svg><span><b>tuyensinh@ut.edu.vn</b>Gửi câu hỏi qua email</span></a>
+    <div class="zl"><b>Zalo</b> tuyensinhuth</div>
+   </div>
+  </details>
+
+ <footer class="ft">
+  <div class="wrap">
+   <div class="ftg">
+    <div>
+     <img src="assets/img/logo-trang.png" alt="UTH" width="249" height="45">
+     <p class="mt"><b>Trường Đại học Giao thông vận tải TP.HCM</b><br>Cơ sở 1: Số 2, đường Võ Oanh, P. Thạnh Mỹ Tây, TP.HCM</p>
+     <div class="soc">
+      <a href="https://www.facebook.com/TruongDHGiaothongvantaiTPHCM" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M14 8h3V4h-3c-2.8 0-4 1.8-4 4.5V11H7v4h3v9h4v-9h3l1-4h-4V8.6c0-.4.3-.6.6-.6z"/></svg></a>
+      <a href="https://www.youtube.com/TruongDHGiaothongvantaiTPHCM" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24"><path d="M23 7.5a3 3 0 00-2.1-2.1C19 5 12 5 12 5s-7 0-8.9.4A3 3 0 001 7.5 31 31 0 00.6 12 31 31 0 001 16.5a3 3 0 002.1 2.1C5 19 12 19 12 19s7 0 8.9-.4a3 3 0 002.1-2.1 31 31 0 00.4-4.5 31 31 0 00-.4-4.5zM9.8 15V9l5.2 3z"/></svg></a>
+      <a href="https://www.tiktok.com/@uth_nef" target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="0 0 24 24"><path d="M16 3c.4 2.4 1.9 4 4.5 4.2v3.4a8 8 0 01-4.4-1.3v6.3A6.4 6.4 0 119.6 9.3v3.5a3 3 0 102.9 3V3z"/></svg></a>
+     </div>
+    </div>
+    <div>
+     <h4>Liên hệ</h4>
+     <ul>
+      <li>Tuyển sinh: <a href="tel:02835128986">028 3512 8986</a>, <a href="tel:0832488288">0832 488 288</a></li>
+      <li>Văn thư: <a href="tel:02838991373">028 3899 1373</a></li>
+      <li>Phòng Đào tạo: <a href="tel:02838992862">0283 899 2862</a></li>
+      <li>ut-hcmc@ut.edu.vn</li>
+     </ul>
+    </div>
+    <div>
+     <h4>Truy cập nhanh</h4>
+     <ul>
+      <li><a href="https://portal.ut.edu.vn" target="_blank" rel="noopener">Cổng sinh viên</a></li>
+      <li><a href="https://courses.ut.edu.vn" target="_blank" rel="noopener">E-Learning</a></li>
+      <li><a href="https://hocbong.ut.edu.vn" target="_blank" rel="noopener">Học bổng</a></li>
+      <li><a href="https://jtst.ut.edu.vn" target="_blank" rel="noopener">Tạp chí Khoa học Giao thông vận tải</a></li>
+      <li><a href="tuyen-sinh.html">Tuyển sinh</a></li>
+      <li><a href="index.html#cong-khai">Công khai</a></li>
+      <li><a href="lien-he.html">Liên hệ</a></li>
+     </ul>
+    </div>
+    <div>
+     <h4>Các cơ sở đào tạo</h4>
+     <ul>
+      <li>Giảng đường An Khánh: Số 10, Đường số 12, P. An Khánh, TP. Thủ Đức</li>
+      <li>Giảng đường Quận 12: Số 70, Đường Tô Ký, P. Trung Mỹ Tây</li>
+      <li>Giảng đường Vũng Tàu: Số 17, Đường 3 tháng 2, P. Phước Thắng</li>
+      <li>Cơ sở 2: Xã Bình An, Huyện Long Thành, Tỉnh Đồng Nai</li>
+     </ul>
+    </div>
+   </div>
+   <div class="copy"><span>© 2026 Trường Đại học Giao thông vận tải TP.HCM</span><span>Bản thiết kế đề xuất, chưa phải trang chính thức</span></div>
+  </div>
+ </footer>
+
+ <nav class="tabbar" aria-label="Thanh điều hướng điện thoại">
+  <a href="index.html" data-tab-page="index"><svg class="ic"><use href="#i-home"/></svg>Trang chủ</a>
+  <a href="nganh-hoc.html" data-tab-page="nganh"><svg class="ic"><use href="#i-book"/></svg>Ngành học</a>
+  <a href="tuyen-sinh.html" data-tab-page="tuyen-sinh"><svg class="ic"><use href="#i-cap"/></svg>Tuyển sinh</a>
+  <a href="tin-tuc.html" data-tab-page="tin"><svg class="ic"><use href="#i-news"/></svg>Tin tức</a>
+  <a href="#" data-open="menu"><svg class="ic"><use href="#i-menu"/></svg>Thêm</a>
+ </nav>
+
+ <div class="sheet" id="sheet" role="dialog" aria-label="Menu" aria-modal="true">
+  <div class="top"><img src="assets/img/logo.png" alt="UTH" style="height:30px;width:auto"><button class="icb" type="button" data-close="menu" aria-label="Đóng menu"><svg class="ic"><use href="#i-x"/></svg></button></div>
+  <nav id="mnav"></nav>
+  <a class="btn" href="tuyen-sinh.html#dang-ky" data-close="menu">Đăng ký xét tuyển</a>
+ </div>
+</div>
+
+<div class="ov" id="ov" role="dialog" aria-label="Tìm kiếm" aria-modal="true">
+ <div class="sbox">
+  <div class="fbox"><svg class="ic"><use href="#i-search"/></svg><input id="sq" type="search" placeholder="Tìm ngành, trang, dịch vụ" autocomplete="off"><button class="icb" type="button" data-close="search" aria-label="Đóng"><svg class="ic"><use href="#i-x"/></svg></button></div>
+  <div class="sres" id="sres"></div>
+ </div>
+</div>
+<div class="toast" id="toast" role="status"></div>
+<script src="assets/js/app.js"></script>
+<script src="assets/js/pages.js"></script>
+</body>
+</html>
